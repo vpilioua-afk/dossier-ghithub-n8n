@@ -1,1 +1,7 @@
-New-Item -ItemType Directory -Force "c:\Users\NEWGATE\Documents\python\ecom-n8n\docs" | Out-Null; Move-Item -LiteralPath "C:\Users\NEWGATE\Desktop\claude.md ecom" -Destination "c:\Users\NEWGATE\Documents\python\ecom-n8n\docs\claude"; Get-ChildItem "c:\Users\NEWGATE\Documents\python\ecom-n8n\docs\claude" | Select-Object Name
+@docs/claude/contexte.md
+@docs/claude/regle.md
+@docs/claude/securite.md
+@docs/claude/conventions.md
+@docs/claude/pieges-n8n.md
+@docs/claude/fin-de-tache.md
+@docs/claude/reponses.md
