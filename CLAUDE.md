@@ -1,0 +1,1 @@
+New-Item -ItemType Directory -Force "c:\Users\NEWGATE\Documents\python\ecom-n8n\docs" | Out-Null; Move-Item -LiteralPath "C:\Users\NEWGATE\Desktop\claude.md ecom" -Destination "c:\Users\NEWGATE\Documents\python\ecom-n8n\docs\claude"; Get-ChildItem "c:\Users\NEWGATE\Documents\python\ecom-n8n\docs\claude" | Select-Object Name
